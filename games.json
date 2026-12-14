@@ -1,0 +1,26 @@
+[
+  {
+    "id": "stk",
+    "name": "Survive the Killer!",
+    "short": "STK",
+    "version": "9.7v",
+    "status": "Stable",
+    "universeId": 1489026993,
+    "placeIds": [4580204640, 6350157277, 6739798578, 11775512993, 11840234178, 11840243894, 11849563578],
+    "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/STK.lua",
+    "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/stk_game80.bin",
+    "accent": [56, 189, 248]
+  },
+  {
+    "id": "mm2",
+    "name": "Murder Mystery 2",
+    "short": "MM2",
+    "version": "1.0v",
+    "status": "Beta",
+    "universeId": 66654135,
+    "placeIds": [142823291, 335132309, 636649648, 80469437126309],
+    "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/M2N.lua",
+    "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/mm2_game80.bin",
+    "accent": [232, 44, 58]
+  }
+]
