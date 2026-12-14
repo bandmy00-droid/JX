@@ -27,16 +27,12 @@
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/mm2_game80.bin",
     "accent": [232, 44, 58]
   },
-  {
-    "id": "soon_1",
-    "name": "???",
-    "version": "???",
-    "empty": true
-  },
-  {
-    "id": "soon_2",
-    "name": "???",
-    "version": "???",
-    "empty": true
-  }
+  { "id": "soon_1", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_2", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_3", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_4", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_5", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_6", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_7", "name": "???", "version": "???", "empty": true },
+  { "id": "soon_8", "name": "???", "version": "???", "empty": true }
 ]
