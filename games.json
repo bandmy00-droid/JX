@@ -5,10 +5,10 @@
     "short": "STK",
     "version": "9.7v",
     "status": "Stable",
-    "cacheTag": "97_549fdf",
+    "cacheTag": "97_1202cf",
     "universeId": 1489026993,
     "placeIds": [4580204640, 6350157277, 6739798578, 11775512993, 11840234178, 11840243894, 11849563578],
-    "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@549fdf9519d9bc511290d38c560032653b98de96/STK.lua",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@1202cfe78456b0d0425b2c1c70fb465d5279dbfc/STK.lua",
     "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/STK.lua",
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/stk_game80.bin",
     "accent": [56, 189, 248]
