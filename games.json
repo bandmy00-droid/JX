@@ -27,12 +27,24 @@
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/mm2_game80.bin",
     "accent": [232, 44, 58]
   },
+  {
+    "id": "aero",
+    "name": "JohnyX Aero",
+    "short": "AERO",
+    "version": "1.0v",
+    "status": "Universal",
+    "universal": true,
+    "cacheTag": "10_3a65a5",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@3a65a56531c69e2ccfda8f6684d94cb203a15aed/AERO.lua",
+    "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/AERO.lua",
+    "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/aero_game80.bin",
+    "accent": [56, 189, 248]
+  },
   { "id": "soon_1", "name": "???", "version": "???", "empty": true },
   { "id": "soon_2", "name": "???", "version": "???", "empty": true },
   { "id": "soon_3", "name": "???", "version": "???", "empty": true },
   { "id": "soon_4", "name": "???", "version": "???", "empty": true },
   { "id": "soon_5", "name": "???", "version": "???", "empty": true },
   { "id": "soon_6", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_7", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_8", "name": "???", "version": "???", "empty": true }
+  { "id": "soon_7", "name": "???", "version": "???", "empty": true }
 ]
