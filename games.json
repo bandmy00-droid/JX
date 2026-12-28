@@ -3,15 +3,27 @@
     "id": "stk",
     "name": "Survive the Killer!",
     "short": "STK",
-    "version": "9.7v",
+    "version": "9.8v",
     "status": "Stable",
-    "cacheTag": "97_73e05d",
+    "cacheTag": "98_b9901e",
     "universeId": 1489026993,
-    "placeIds": [4580204640, 6350157277, 6739798578, 11775512993, 11840234178, 11840243894, 11849563578],
-    "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@73e05da59e3262bd4e501d41e1d289cc253d36e6/STK.lua",
+    "placeIds": [
+      4580204640,
+      6350157277,
+      6739798578,
+      11775512993,
+      11840234178,
+      11840243894,
+      11849563578
+    ],
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@b9901e26a8673102c9b97a9518f49df1746c9d35/STK.lua",
     "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/STK.lua",
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/stk_game80.bin",
-    "accent": [56, 189, 248]
+    "accent": [
+      56,
+      189,
+      248
+    ]
   },
   {
     "id": "mm2",
@@ -21,11 +33,20 @@
     "status": "Beta",
     "cacheTag": "11_755474",
     "universeId": 66654135,
-    "placeIds": [142823291, 335132309, 636649648, 80469437126309],
+    "placeIds": [
+      142823291,
+      335132309,
+      636649648,
+      80469437126309
+    ],
     "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@755474bcf7e80290d3905f5fb840393d297ebd2c/M2N.lua",
     "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/M2N.lua",
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/mm2_game80.bin",
-    "accent": [232, 44, 58]
+    "accent": [
+      232,
+      44,
+      58
+    ]
   },
   {
     "id": "aero",
@@ -38,13 +59,52 @@
     "cdnUrl": "https://cdn.jsdelivr.net/gh/bandmy00-droid/JX@3a65a56531c69e2ccfda8f6684d94cb203a15aed/AERO.lua",
     "scriptUrl": "https://raw.githubusercontent.com/bandmy00-droid/JX/refs/heads/main/AERO.lua",
     "iconBinUrl": "https://bandbebi-johnyx-gw.static.hf.space/aero_game80.bin",
-    "accent": [56, 189, 248]
+    "accent": [
+      56,
+      189,
+      248
+    ]
   },
-  { "id": "soon_1", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_2", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_3", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_4", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_5", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_6", "name": "???", "version": "???", "empty": true },
-  { "id": "soon_7", "name": "???", "version": "???", "empty": true }
+  {
+    "id": "soon_1",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_2",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_3",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_4",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_5",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_6",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  },
+  {
+    "id": "soon_7",
+    "name": "???",
+    "version": "???",
+    "empty": true
+  }
 ]
